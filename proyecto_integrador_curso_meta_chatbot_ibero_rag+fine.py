@@ -9,7 +9,7 @@ Original file is located at
 # Instalación de herramientas
 """
 
-!pip install transformers peft accelerate trl --quiet
+#!pip install transformers peft accelerate trl --quiet
 
 import torch
 from google.colab import userdata
@@ -150,7 +150,7 @@ print(respuesta_base)
 """Se genera ua prueba antes de realizar ajuste fino. Como se puede observar la respuesta es pobre (inventada)."""
 
 # Configuraión de LoRA
-!pip uninstall -y torchao --quiet
+#!pip uninstall -y torchao --quiet
 
 from peft import LoraConfig, get_peft_model
 from transformers import set_seed
@@ -212,7 +212,7 @@ modelo_lora.push_to_hub("DanielIsildor/tinyllama-chatbot-IBEROPuebla-prospectos-
 # Pipeline completo RAG +  Fine Tuning
 """
 
-!pip install groq -q
+#!pip install groq -q
 
 from groq import Groq
 client = Groq(api_key=userdata.get('GROQ_API_KEY'))
